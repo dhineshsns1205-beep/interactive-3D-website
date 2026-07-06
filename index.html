@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Image Generator</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Image Generator</h1>
+
+<div class="card">
+
+<textarea
+id="prompt"
+placeholder="Describe your image..."
+></textarea>
+
+<select id="size">
+<option>512 x 512</option>
+<option>768 x 768</option>
+<option selected>1024 x 1024</option>
+</select>
+
+<select id="model">
+<option>DALL·E</option>
+<option>Stable Diffusion</option>
+<option>FLUX</option>
+</select>
+
+<button id="generate">
+Generate Image
+</button>
+
+<div class="loader hidden"></div>
+
+<img
+id="image"
+src="https://via.placeholder.com/512x512?text=AI+Image"
+alt="Generated Image"
+/>
+
+<button id="download">
+Download
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
